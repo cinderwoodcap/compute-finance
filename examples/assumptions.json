@@ -1,0 +1,18 @@
+{
+  "gpu_count": 256,
+  "hours_per_month": 730,
+  "term_months": 36,
+  "utilization": 0.7,
+  "revenue_per_gpu_hour": 2.5,
+  "gpu_capex": 30000.0,
+  "down_payment": 0.3,
+  "annual_debt_rate": 0.1,
+  "owned_fixed_cost_per_gpu_month": 160.0,
+  "owned_variable_cost_per_gpu_hour": 0.2,
+  "residual_fraction": 0.15,
+  "lease_per_gpu_month": 980.0,
+  "lease_variable_cost_per_gpu_hour": 0.2,
+  "capacity_rate_per_gpu_hour": 1.7,
+  "capacity_min_commitment": 0.5,
+  "annual_discount_rate": 0.15
+}
